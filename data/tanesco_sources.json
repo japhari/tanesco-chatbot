@@ -1,0 +1,54 @@
+{
+  "organization": "Tanzania Electric Supply Company Limited (TANESCO)",
+  "website": "https://www.tanesco.co.tz/",
+  "verified_on": "2026-07-03",
+  "official_pages": {
+    "home": "https://www.tanesco.co.tz/",
+    "outages": "https://www.tanesco.co.tz/outages",
+    "tariffs": "https://www.tanesco.co.tz/tariffs",
+    "customer_charter": "https://www.tanesco.co.tz/customer-charter",
+    "service_line": "https://www.tanesco.co.tz/serviceline",
+    "luku_last_purchase": "https://www.tanesco.co.tz/meterpurchase",
+    "property_tax": "https://www.tanesco.co.tz/propertytax",
+    "meter_key_change": "https://www.tanesco.co.tz/meterkeychange",
+    "safety": "https://www.tanesco.co.tz/safety",
+    "contact": "https://www.tanesco.co.tz/contact",
+    "nikonekt": "https://nikonekt.tanesco.co.tz",
+    "investor_portal": "https://tims.tanesco.co.tz",
+    "whistleblower": "https://whistleblower.tanesco.co.tz"
+  },
+  "api": {
+    "base": "https://www.tanesco.co.tz/api/v1/",
+    "tariffs": "https://www.tanesco.co.tz/api/v1/documents/allTariffs?page=0&size=20",
+    "customer_charter": "https://www.tanesco.co.tz/api/v1/documents/allCustomerCharter?page=0&size=20",
+    "current_tenders": "https://www.tanesco.co.tz/api/v1/documents/allCurrentTender?page=0&size=20",
+    "legal_documents": "https://www.tanesco.co.tz/api/v1/documents/allLegalDocuments?page=0&size=20"
+  },
+  "documents": [
+    {
+      "title": "TANESCO approved Tariffs",
+      "category": "TARIFFS",
+      "url": "https://www.tanesco.co.tz/api/v1/uploads/tanesco_approved_tariffs.pdf",
+      "uuid": "6b2520b7-65ab-4945-a954-8c3d93b78211"
+    },
+    {
+      "title": "CUSTOMER SERVICE CHARTER",
+      "category": "CUSTOMER_CHARTER",
+      "url": "https://www.tanesco.co.tz/api/v1/uploads/customer_service_charter..pdf",
+      "uuid": "892c0a82-034d-4808-a221-4651382ac79e"
+    },
+    {
+      "title": "MKATABA WA HUDUMA KWA WATEJA",
+      "category": "CUSTOMER_CHARTER",
+      "url": "https://www.tanesco.co.tz/api/v1/uploads/mkataba_wa_huduma_kwa_wateja..pdf",
+      "uuid": "3e2a9ded-ec97-4c1e-9127-2b01992ede84"
+    }
+  ],
+  "social": {
+    "facebook": "https://m.facebook.com/tanescoyetutz/",
+    "x": "https://x.com/tanescoyetutz",
+    "instagram": "https://www.instagram.com/tanesco_official_page/",
+    "youtube": "https://www.youtube.com/@umemeforum/",
+    "whatsapp": "https://wa.me/255758346869"
+  }
+}
